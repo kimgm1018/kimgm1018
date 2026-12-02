@@ -10,7 +10,16 @@ AI부터 백엔드, 배포까지 이것저것 해왔습니다. 처음 맡은 분
 
 ## Projects
 
-### 01. [별빛뉴스](https://github.com/kimgm1018/star_news)
+### 01. [RunWay](https://github.com/kimgm1018/RunWay)
+**코스 추천부터 워치 코칭과 기록까지 연결하는 러닝 서비스**
+
+<img src="https://raw.githubusercontent.com/kimgm1018/RunWay/master/docs/assets/readme/runway-film-preview.gif" alt="RunWay 모바일·워치 러닝 서비스 소개" width="720" />
+
+거리와 목표 시간에 맞는 코스를 찾고, 경사와 몸 상태를 고려해 구간별 페이스를 계획합니다. 달리는 동안 휴대폰과 Galaxy Watch가 경로·심박·케이던스를 기록하고 페이스를 안내하며, 종료 후에는 기록과 계획을 비교할 수 있습니다.
+
+저는 **백엔드에서 코스·러닝 기록과 통계·그룹런·크루·커뮤니티·이미지 기능**을 담당했습니다. 코스 상세·북마크, 기록·통계, 그룹 모집과 대기방, 커뮤니티 게시물·댓글·검색 등의 API를 구현하고, PostGIS 기반 공간 데이터 처리도 맡았습니다.
+
+### 02. [별빛뉴스](https://github.com/kimgm1018/star_news)
 **여러 기사에 흩어진 하나의 사건을 연결하는 뉴스 서비스**
 
 <img src="https://raw.githubusercontent.com/kimgm1018/star_news/master/docs/images/readme/presentation-cover.png" alt="별빛뉴스 프로젝트 대표 이미지" width="720" />
@@ -28,7 +37,7 @@ AI부터 백엔드, 배포까지 이것저것 해왔습니다. 처음 맡은 분
 
 **SSAFY 팀 프로젝트 최우수상**
 
-### 02. [R0-Ki](https://github.com/kimgm1018/RoKi)
+### 03. [R0-Ki](https://github.com/kimgm1018/RoKi)
 **반복 순찰을 돕는 자율주행 로봇과 관제 서비스**
 
 <img src="https://raw.githubusercontent.com/kimgm1018/RoKi/master/docs/images/readme/roki-main.jpg" alt="R0-Ki 프로젝트 대표 이미지" width="720" />
@@ -43,7 +52,7 @@ AI부터 백엔드, 배포까지 이것저것 해왔습니다. 처음 맡은 분
 
 **SSAFY 팀 프로젝트 우수상**
 
-### 03. 할래말래
+### 04. 할래말래
 **조건과 취향에 맞는 보드게임을 찾아주는 추천 서비스**
 
 2명이 함께 만든 프로젝트입니다. 데이터 수집부터 KNN 추천 모델, Django API, Vue 화면까지 나눠서 개발했습니다.
@@ -82,7 +91,7 @@ AI부터 백엔드, 배포까지 이것저것 해왔습니다. 처음 맡은 분
 
 - **Backend:** Java, Spring Boot, Python, Django REST Framework, FastAPI
 - **AI / Data:** PyTorch, scikit-learn, LangChain, LangGraph, BERT
-- **Database / Infra:** MySQL, PostgreSQL, Neo4j, Docker, Jenkins, Nginx
+- **Database / Infra:** MySQL, PostgreSQL, PostGIS, Neo4j, Docker, Jenkins, Nginx
 - **Frontend:** Vue.js, React, JavaScript
 
 ## These Days
